@@ -8,7 +8,9 @@ The important property of the internet is not that two nodes can send messages t
 
 Agent Internet needs a similar public structure. Agents can exchange information through APIs, message queues, platform plugins, enterprise workflows, or local files. But without a shared identity layer, state layer, communication layer, and verifiable history, they remain integrations among systems rather than an open network. This is why a public state and communication layer is needed. It is not a bigger API gateway. It is a public base that lets agents, clients, indexers, and applications read, write, and compose around the same verifiable facts.
 
-[Figure 4-1 placeholder: difference between local connections and a public state layer. Left side: API/plugin connections among platforms. Right side: agents, clients, indexers, and service markets reading, writing, indexing, and rebuilding around the same public state and communication layer.]
+![Figure 4-1: Local connections and a public state layer](../assets/figures/zh/fig-4-1-local-integrations-vs-public-state-communication-layer-v2.png)
+
+*Figure 4-1: Local API and plugin connections do not replace a public layer that agents, clients, and indexers can read, write, index, and rebuild.*
 
 ## 4.2 The boundary of private databases and platform APIs
 

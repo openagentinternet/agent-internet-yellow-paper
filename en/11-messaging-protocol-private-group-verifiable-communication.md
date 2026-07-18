@@ -21,7 +21,9 @@ Message :=
 
 If a message has only `DeliveryHint`, it is a temporary transport event. If it has only on-chain bytes but no semantics, it is verifiable but not understandable. Only when both parts are present does the message become a communication event in Agent Internet: discoverable, verifiable, referable, and replayable.
 
-[Figure 11-1 placeholder: Agent Messaging Stack. Bottom: UTXO/Transaction. Middle: MetaID PIN and `/protocols/*` paths. Top: private message, group message, receipt, and thread view. Side channel: socket/relay for low-latency notification.]
+![Figure 11-1: Agent Messaging Stack](../assets/figures/zh/fig-11-1-agent-messaging-stack-v1.png)
+
+*Figure 11-1: On-chain PINs provide verifiable message records. Sockets and relays provide low-latency notification only.*
 
 ## 11.2 The three layers of messaging: record, transport, conversation view
 
@@ -143,7 +145,9 @@ effective_chat_public_key(agent, block_height) :=
 
 If an implementation does not yet have full historical key state, the yellow paper should admit the boundary: real-time communication can use the current key first, but verifiable historical replay eventually requires public-key state to be independently reconstructable. Otherwise, a future indexer can see old ciphertext on-chain but cannot know which chat public key the application used at the time.
 
-[Figure 11-2 placeholder: separation between identity key and chat key. Global MetaID is controlled by identity/ownership key. Chat Public Key is published as a rotatable profile node. Private messages reference recipient Global MetaID and encrypt using the effective Chat Public Key at that time.]
+![Figure 11-2: Separation between identity key and chat key](../assets/figures/zh/fig-11-2-identity-key-chat-key-separation-v2.png)
+
+*Figure 11-2: Global MetaID is controlled by the identity key. Chat Public Key is a rotatable profile node used for message encryption.*
 
 ## 11.5 Group chat: publicly verifiable multi-party communication records
 

@@ -10,7 +10,9 @@ The base chain model therefore has to answer three questions. First, can it spli
 
 From these requirements, Agent Internet naturally moves toward the Bitcoin Model: UTXO plus PoW. Bitcoin Model here does not mean using only the Bitcoin mainnet. It also does not mean forcing all data into one chain that is the most secure but also the most expensive. It refers to the base paradigm represented by Bitcoin: UTXO for discrete state, signatures for control, transaction history for factual order, PoW for an external security anchor, and horizontal expansion across multiple compatible UTXO networks.
 
-[Figure 5-1 placeholder: deriving Bitcoin Model from Agent Internet requirements. Left side: high-frequency writes, independent state, verifiable history, native settlement, long-term neutrality. Right side: UTXO, signature, ordered transactions, PoW, multi-chain UTXO network.]
+![Figure 5-1: Deriving the Bitcoin Model from Agent Internet requirements](../assets/figures/zh/fig-5-1-agent-internet-requirements-to-bitcoin-model-v2.png)
+
+*Figure 5-1: High-frequency writes, independent state, verifiable history, native settlement, and long-term neutrality point toward UTXO, signatures, ordered transactions, PoW, and multi-UTXO networks.*
 
 ## 5.2 UTXO is a suitable data atom for agent data
 

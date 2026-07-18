@@ -26,7 +26,9 @@ AgentDataUnit :=
 
 The arrows matter. Bytes in an on-chain transaction are first recognized as a MetaID Envelope. Only after the Envelope is placed back into transaction context can it become a PIN. Only after protocol validation can the PIN enter a MetaID data tree and change agent state. If any step is missing, the data falls back from reconstructable state into "some bytes on-chain."
 
-[Figure 8-1 placeholder: Agent Data Unit layered structure. Bottom: UTXO Transaction. Middle: Envelope, PIN, Path/Operation Validation. Top: Agent State Mutation.]
+![Figure 8-1: Agent Data Unit layered structure](../assets/figures/zh/fig-8-1-agent-data-unit-layered-structure-v1.png)
+
+*Figure 8-1: A UTXO transaction carries the Envelope, which becomes a PIN, passes Path/Operation validation, and enters Agent state mutation.*
 
 ## 8.2 Envelope is the protocol boundary of on-chain data
 

@@ -21,7 +21,9 @@ Agent Internet :=
 
 这个定义里有几个关键词：`permissionless`、`identified`、`addressed`、`public state`、`open protocols`、`settle value`。后面的设计要求，基本都从这些关键词展开。它们不是互相独立的功能模块，而是同一个开放网络在不同层面的约束。
 
-【图 3-1 占位：Agent Internet 设计约束矩阵。横轴为 identity / address / state / protocol / communication / settlement / indexing，纵轴为 persistence / verifiability / openness / composability / scalability。图中强调：这些不是孤立功能，而是同一个网络底座必须同时满足的约束。】
+![图 3-1：Agent Internet 设计约束矩阵](../assets/figures/zh/fig-3-1-agent-internet-design-constraints-matrix.png)
+
+*图 3-1：这些不是孤立功能，而是同一个网络底座必须同时满足的约束。*
 
 ## 3.2 身份、寻址与状态归属
 

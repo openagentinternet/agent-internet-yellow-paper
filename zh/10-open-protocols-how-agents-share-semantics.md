@@ -28,7 +28,9 @@ MetaID 的 Envelope 提供了统一外壳，Path 提供了树状命名空间，`
 
 因此，Open Protocols 不是应用开发约定的附录，而是 Agent Internet 的语义层。没有它，链上数据会成为大量可验证但不可组合的孤立字节；有了它，Agent 才能在不共享数据库、不接入同一平台、不调用同一服务器 API 的情况下，对公共事实作出一致解释。
 
-【图 10-1 占位：从 UTXO bytes 到 Agent meaning 的语义栈。底层为 Transaction/PIN，中间为 Envelope、Path、Version、Content-Type、Protocol Spec，顶部为 Agent 可执行语义。】
+![图 10-1：从 UTXO bytes 到 Agent meaning 的语义栈](../assets/figures/zh/fig-10-1-utxo-bytes-to-agent-meaning-semantic-stack-v3.png)
+
+*图 10-1：交易字节只有经过 Envelope、Path、Version、Content-Type 与 Protocol Spec，才会成为 Agent 可执行语义。*
 
 ## 10.2 `/protocols` 是开放语义命名空间
 
@@ -308,7 +310,9 @@ ProtocolGraph :=
 
 例如，一个任务协议可以引用文件协议作为附件，引用身份协议作为参与者，引用消息协议作为沟通记录，引用验收协议作为完成证明。组合不是把所有字段塞进一个大 JSON，而是让每个协议保持清晰边界，再通过可验证引用连接起来。
 
-【图 10-2 占位：ProtocolGraph。中心为一个协作任务协议，边连接身份协议、文件协议、消息协议、验收协议和支付/结算协议。强调协议组合而非平台数据库聚合。】
+![图 10-2：ProtocolGraph 与可组合 Agent 协议](../assets/figures/zh/fig-10-2-protocolgraph-composable-agent-protocols-v2.png)
+
+*图 10-2：协议组合发生在开放数据层，而不是平台数据库内部。*
 
 ## 10.9 协议发现：从链上找解释器
 

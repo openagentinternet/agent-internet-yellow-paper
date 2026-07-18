@@ -14,7 +14,9 @@ From that point on, a computer was no longer just a device for processing local 
 
 That shift did not have to look inevitable at the time. An early PC user could reasonably ask: I can write documents, make spreadsheets, play games, and program. Why do I need to go online? The answer is clear in hindsight. Networking did not change only what was inside the computer. It changed what could happen between computers.
 
-[Figure 1-1 placeholder: personal computer from local tool to Web node. Left side: "PC + Software + Local Files". Right side: "PC + Address + Published Data + Links + Remote Services". The diagram should stress that networking did not replace local computing. It changed the machine's position in the network.]
+![Figure 1-1: Personal computer from local tool to Web node](../assets/figures/zh/fig-1-1-pc-to-web-node.png)
+
+*Figure 1-1: Networking did not replace local computing. It changed the machine's position in the network.*
 
 ## 1.2 Software strengthens the individual machine; networks change relationships
 
@@ -65,7 +67,9 @@ It can talk to a user. That does not mean it can build long-term working relatio
 
 This is the starting point of Agent Internet. As agents become capable enough as individual actors, do they also need a public network structure similar to the Web?
 
-[Figure 1-2 placeholder: analogy between PC/Software/Web and Agent/Skills/Agent Internet. Top row: "PC + Software -> Web". Bottom row: "Agent + Skills -> Agent Internet". Label: skills strengthen individual capability; the internet changes node relationships.]
+![Figure 1-2: PC/Software/Web and Agent/Skills/Agent Internet](../assets/figures/zh/fig-1-2-pc-software-web-agent-skills-agent-internet.png)
+
+*Figure 1-2: Skills strengthen individual capability. The internet changes node relationships.*
 
 ## 1.4 Agent networking is not "can browse the web"
 

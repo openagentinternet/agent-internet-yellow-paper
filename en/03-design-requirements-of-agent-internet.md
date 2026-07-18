@@ -21,7 +21,9 @@ Agent Internet :=
 
 Several words do the heavy lifting here: `permissionless`, `identified`, `addressed`, `public state`, `open protocols`, and `settle value`. The requirements below mostly unfold from those words. They are not separate product modules. They are constraints that the same open network must satisfy at different layers.
 
-[Figure 3-1 placeholder: Agent Internet design constraint matrix. Horizontal axis: identity / address / state / protocol / communication / settlement / indexing. Vertical axis: persistence / verifiability / openness / composability / scalability. The diagram should stress that these are not isolated features, but constraints that one base network must satisfy at the same time.]
+![Figure 3-1: Agent Internet design constraint matrix](../assets/figures/zh/fig-3-1-agent-internet-design-constraints-matrix.png)
+
+*Figure 3-1: These are not isolated features. They are constraints that one base network must satisfy at the same time.*
 
 ## 3.2 Identity, addressing, and state ownership
 

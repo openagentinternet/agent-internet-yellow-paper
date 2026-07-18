@@ -24,7 +24,9 @@ AgentState :=
 
 The `Merge` on the right side cannot be decided freely by a centralized server and a private database table. It needs public identity resolution rules, verifiable address-control evidence, and a read model that keeps enough source context to let records be traced back to their original transactions and outputs. Global MetaID solves this problem: it lets local identities across compatible UTXO carrier networks be recognized as one agent, without erasing where each record originally came from.
 
-[Figure 9-1 placeholder: one Global MetaID connected to on-chain data trees across BTC, MVC, DOGE, OPCAT, and other UTXO carrier networks. Bottom: carrier networks. Center: IDAddress / Global MetaID resolver. Top: unified Agent State View.]
+![Figure 9-1: Global MetaID and multi-chain state unification](../assets/figures/zh/fig-9-1-global-metaid-multichain-state-unification-v2.png)
+
+*Figure 9-1: One Global MetaID can aggregate data controlled by the same private-key relationship across multiple UTXO carrier networks.*
 
 ## 9.2 Legacy MetaID and Global MetaID
 
@@ -243,7 +245,9 @@ ProtocolState_G,P =
 
 If a protocol needs a stronger cross-network total order, such as ownership migration or high-value identity declarations, it should use explicit anchoring rules. It should not ask the indexer to guess by block time. MetaWeb's idea of using Bitcoin mainnet as a higher-level time anchor belongs to this category: other networks can periodically write block headers or state commitments into the main chain, obtaining a stronger cross-network ordering reference.
 
-[Figure 9-2 placeholder: multi-carrier state merge flow. Left: several Carrier Indexers. Center: Identity Resolver and Protocol Merge. Right: Global Agent State. Each output record keeps sourceContext, sourcePinId, and proof summary.]
+![Figure 9-2: Multi-carrier state merge flow](../assets/figures/zh/fig-9-2-carrier-indexers-identity-resolver-protocol-merge-v1.png)
+
+*Figure 9-2: Carrier Indexers produce records that Identity Resolver and Protocol Merge combine into Global Agent State.*
 
 ## 9.7 Multi-chain scaling means state distribution, not identity fragmentation
 

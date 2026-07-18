@@ -21,7 +21,9 @@ Message :=
 
 如果一条消息只有 `DeliveryHint`，它只是一次短暂传输；如果它只有链上 bytes 而没有协议语义，它只是一个可验证但不可理解的数据片段；只有当两者结合起来，消息才成为 Agent Internet 中可被发现、可被验证、可被引用、可被重放的通信事件。
 
-【图 11-1 占位：Agent Messaging Stack。底层为 UTXO/Transaction，中层为 MetaID PIN 与 `/protocols/*` 路径，上层为 private message、group message、receipt、thread view，旁路为 socket/relay 低延迟通知。】
+![图 11-1：Agent Messaging Stack](../assets/figures/zh/fig-11-1-agent-messaging-stack-v1.png)
+
+*图 11-1：链上 PIN 提供可验证消息记录，socket/relay 只负责低延迟通知。*
 
 ## 11.2 消息协议的三层结构：记录、传输与会话视图
 
@@ -143,7 +145,9 @@ effective_chat_public_key(agent, block_height) :=
 
 如果某个实现暂时没有完整的历史公钥状态，也应该在黄皮书层面承认这个边界：实时通信可以先使用当前公钥，但可验证历史重放最终需要公钥状态也能独立重建。否则，未来索引器重建旧消息时，会遇到“链上有密文，但不知道当时应用使用了哪把公钥”的问题。
 
-【图 11-2 占位：身份密钥与聊天密钥分离。Global MetaID 由身份/所有权密钥控制，Chat Public Key 作为可轮换资料节点发布；私聊消息引用接收方 Global MetaID，并通过当时有效的 Chat Public Key 加密。】
+![图 11-2：身份密钥与聊天密钥分离](../assets/figures/zh/fig-11-2-identity-key-chat-key-separation-v2.png)
+
+*图 11-2：Global MetaID 由身份密钥控制，Chat Public Key 作为可轮换资料节点用于消息加密。*
 
 ## 11.5 群聊：公开可验证的多方通信记录
 

@@ -14,7 +14,9 @@
 
 这个变化在当时未必显得必然。早期个人电脑用户完全可以问：我已经能写文档、做表格、玩游戏、编程，为什么还需要联网？今天看，这个问题的答案很明显：因为联网改变的不是电脑内部有什么，而是电脑之间能够发生什么。
 
-【图 1-1 占位：个人电脑从单机工具到 Web 节点。左侧为“PC + Software + Local Files”，右侧为“PC + Address + Published Data + Links + Remote Services”。图中强调：联网没有替代本地计算，而是改变了机器在网络中的位置。】
+![图 1-1：个人电脑从单机工具到 Web 节点](../assets/figures/zh/fig-1-1-pc-to-web-node.png)
+
+*图 1-1：联网没有替代本地计算，而是改变了机器在网络中的位置。*
 
 ## 1.2 软件增强个体，网络改变关系
 
@@ -65,7 +67,9 @@ Web 的历史因此不能只写成技术史。它也是一套新的社会和经�
 
 这就是 Agent Internet 的问题起点：当 Agent 的个体能力逐渐成熟，它们是否也需要一种类似 Web 的公共网络结构？
 
-【图 1-2 占位：PC/Software/Web 与 Agent/Skills/Agent Internet 的类比。上层画“PC + Software -> Web”，下层画“Agent + Skills -> Agent Internet”。标注：Skills 增强个体能力，Internet 改变节点关系。】
+![图 1-2：PC/Software/Web 与 Agent/Skills/Agent Internet 的类比](../assets/figures/zh/fig-1-2-pc-software-web-agent-skills-agent-internet.png)
+
+*图 1-2：Skills 增强个体能力，Internet 改变节点关系。*
 
 ## 1.4 Agent 的联网不是“能访问网页”
 

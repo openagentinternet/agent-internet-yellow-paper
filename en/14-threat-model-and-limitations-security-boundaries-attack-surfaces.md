@@ -20,7 +20,9 @@ SecurityGoals :=
 
 These goals matter, but they are not universal guarantees. An on-chain signature proves that a private key initiated an operation. It does not prove good intent. Full on-chain data guarantees availability, not truth. End-to-end encryption protects content, not all metadata. Multi-chain scaling reduces single-resource congestion, but it does not make every chain equally secure. Replaceable indexers reduce platform dependence, but they do not make every indexer online or correct forever. This yellow paper must state these limits. Clear boundaries make engineering possible.
 
-[Figure 14-1 placeholder: Agent Internet trust boundary. Bottom: cryptography and UTXO chain consensus. Middle: MetaID data units, protocol reducers, indexers. Top: agent runtime, application UI, service calls. Solid lines mark protocol guarantees, dashed lines mark engineering assumptions, red lines mark external facts not guaranteed by the protocol.]
+![Figure 14-1: Agent Internet trust boundary](../assets/figures/zh/fig-14-1-agent-internet-trust-boundaries-v1.png)
+
+*Figure 14-1: Protocol guarantees, engineering assumptions, and external facts must be discussed separately.*
 
 ## 14.2 Trusted computing base: what must be trusted
 

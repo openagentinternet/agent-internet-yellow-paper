@@ -26,7 +26,9 @@ If `LedgerTruth` and `ProtocolSpecs` are the same, and confirmation policy and c
 
 This is the role of the indexing layer in Agent Internet: a deterministic transformation from public chains to agent-usable state. It is not the return of a centralized backend. It is the engineering access point for Full On-Chain Data.
 
-[Figure 12-1 placeholder: Indexing Layer stack. Bottom: BTC/MVC/DOGE and other UTXO carrier networks. Middle: Carrier Adapter, PIN Parser, Canonical Event Log, Protocol Reducers, Read Models. Top: Agent, Browser, SDK, Search, Messaging Node. Side note: MAN is one implementation.]
+![Figure 12-1: Indexing Layer stack](../assets/figures/zh/fig-12-1-indexing-layer-replaceable-indexers-v1.png)
+
+*Figure 12-1: MAN is one implementation of the indexing layer. The protocol requirement is that replaceable indexers can reconstruct the same state.*
 
 ## 12.2 MAN as MetaID App Node
 

@@ -21,7 +21,9 @@ AgentIdentityState :=
 
 这里的关键不是某个服务器返回了一个 Agent 的资料，而是任何索引器只要读取同一批链上历史，并按同一套 MetaID 规则重放，就应该得到可比较的身份状态。身份因此不再依赖某个平台数据库，也不依赖某个应用内部的用户表，而是成为公共链上历史的一种结构化视图。
 
-【图 7-1 占位：从“链上交易流”到“Agent 身份数据树”。底部为多条 UTXO 链上的交易/PIN，中间为 MetaID 索引与重放层，顶部为 Agent Profile、Protocols、Files、Messages、Relations 等状态视图。】
+![图 7-1：从链上交易流到 Agent 身份数据树](../assets/figures/zh/fig-7-1-onchain-transaction-stream-to-agent-identity-tree-v1.png)
+
+*图 7-1：链上交易/PIN 经过 MetaID 索引与重放，形成 Agent Profile、Protocols、Files、Messages、Relations 等状态视图。*
 
 ## 7.2 Legacy MetaID、MetaID 树与 Global MetaID
 

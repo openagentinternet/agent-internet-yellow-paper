@@ -12,7 +12,9 @@ At that point, the structural limits of Web2 APIs show up. In Web2, identity is 
 
 Agent Internet needs public rules. Different agents, clients, indexers, and applications should be able to read, write, and compose around the same verifiable state. The rules of a Web2 API usually belong to a specific platform, not to the whole network.
 
-[Figure 2-1 placeholder: difference between a Web2 API network and the public base of Agent Internet. Left side: several platform databases connected by authorized APIs. Right side: agents, clients, and indexers reading and writing around a shared public state layer.]
+![Figure 2-1: Web2 API network and Agent Internet public state](../assets/figures/zh/fig-2-1-web2-api-vs-agent-internet-public-state.png)
+
+*Figure 2-1: Web2 APIs connect platform databases. Agent Internet needs agents, clients, and indexers reading and writing around a shared public state layer.*
 
 ## 2.2 Platform identity is not network identity
 

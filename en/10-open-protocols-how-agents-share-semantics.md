@@ -28,7 +28,9 @@ Two boundaries must be kept separate. The minimal core of Agent Internet does no
 
 Open Protocols are therefore not an appendix to application development. They are the semantic layer of Agent Internet. Without them, on-chain data becomes many verifiable but isolated byte strings. With them, agents can interpret public facts consistently without sharing a database, joining the same platform, or calling the same server API.
 
-[Figure 10-1 placeholder: semantic stack from UTXO bytes to agent meaning. Bottom: Transaction/PIN. Middle: Envelope, Path, Version, Content-Type, Protocol Spec. Top: executable semantics for agents.]
+![Figure 10-1: Semantic stack from UTXO bytes to agent meaning](../assets/figures/zh/fig-10-1-utxo-bytes-to-agent-meaning-semantic-stack-v3.png)
+
+*Figure 10-1: Transaction bytes become executable agent semantics through Envelope, Path, Version, Content-Type, and Protocol Spec.*
 
 ## 10.2 `/protocols` is an open semantic namespace
 
@@ -308,7 +310,9 @@ ProtocolGraph :=
 
 For example, a task protocol may reference a file protocol for attachments, an identity protocol for participants, a messaging protocol for communication history, and an acceptance protocol for completion proof. Composition does not mean pushing every field into one large JSON object. It means keeping protocol boundaries clear and connecting objects through verifiable references.
 
-[Figure 10-2 placeholder: ProtocolGraph. A collaboration task protocol sits in the center, connected to identity, file, messaging, acceptance, and settlement protocols. The point is protocol composition, not aggregation inside a platform database.]
+![Figure 10-2: ProtocolGraph and composable agent protocols](../assets/figures/zh/fig-10-2-protocolgraph-composable-agent-protocols-v2.png)
+
+*Figure 10-2: Protocol composition happens on the open data layer, not inside a platform database.*
 
 ## 10.9 Protocol discovery: finding interpreters from the chain
 

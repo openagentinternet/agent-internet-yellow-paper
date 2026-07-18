@@ -10,7 +10,9 @@
 
 从这些要求出发，Agent Internet 更自然地走向 Bitcoin Model，也就是 UTXO + PoW。这里的 Bitcoin Model 不是指只使用 Bitcoin 主链，也不是把所有数据都挤进单条最安全但最昂贵的链，而是指采用 Bitcoin 所代表的底层范式：用 UTXO 表达离散状态，用签名表达控制权，用交易历史表达事实顺序，用 PoW 提供外部安全锚，并在多条同构 UTXO 网络之间获得横向扩展能力。
 
-【图 5-1 占位：从 Agent Internet 需求反推 Bitcoin Model。左侧为“高频写入、状态独立、可验证历史、原生结算、长期中立”，右侧映射到“UTXO、Signature、Ordered Transactions、PoW、Multi-chain UTXO Network”。】
+![图 5-1：从 Agent Internet 需求反推 Bitcoin Model](../assets/figures/zh/fig-5-1-agent-internet-requirements-to-bitcoin-model-v2.png)
+
+*图 5-1：高频写入、状态独立、可验证历史、原生结算与长期中立，分别指向 UTXO、签名、交易顺序、PoW 和多 UTXO 网络。*
 
 ## 5.2 UTXO 是适合 Agent 数据的数据原子
 

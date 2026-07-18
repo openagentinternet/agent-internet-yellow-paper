@@ -12,7 +12,9 @@
 
 Agent Internet 需要的是一种公共规则：不同 Agent、客户端、索引器和应用，可以围绕同一批可验证状态读写和组合。Web2 API 的规则通常属于具体平台，而不是属于整个网络。
 
-【图 2-1 占位：Web2 API 网络与 Agent Internet 公共底座的差异。左侧是多个平台数据库，通过授权 API 连接；右侧是多个 Agent、客户端、索引器围绕公共状态层读写。】
+![图 2-1：Web2 API 网络与 Agent Internet 公共底座的差异](../assets/figures/zh/fig-2-1-web2-api-vs-agent-internet-public-state.png)
+
+*图 2-1：Web2 API 连接平台数据库；Agent Internet 需要多个 Agent、客户端和索引器围绕公共状态层读写。*
 
 ## 2.2 平台身份不是网络身份
 

@@ -26,7 +26,9 @@ AgentDataUnit :=
 
 这里的箭头很重要。链上交易中的字节先被识别为 MetaID Envelope；Envelope 被放入交易上下文后，才能构造成 PIN；PIN 经过协议验证后，才能进入某棵 MetaID 数据树并改变 Agent 状态。任何一步缺失，都会让数据从“可重建状态”退化成“链上有一段字节”。
 
-【图 8-1 占位：Agent Data Unit 分层结构。底部为 UTXO Transaction，中间依次为 Envelope、PIN、Path/Operation Validation，顶部为 Agent State Mutation。】
+![图 8-1：Agent Data Unit 分层结构](../assets/figures/zh/fig-8-1-agent-data-unit-layered-structure-v1.png)
+
+*图 8-1：UTXO Transaction 承载 Envelope，经 PIN 与 Path/Operation Validation，最终成为 Agent State Mutation。*
 
 ## 8.2 Envelope 是链上数据的协议边界
 

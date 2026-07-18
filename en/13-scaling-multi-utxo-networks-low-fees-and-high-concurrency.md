@@ -8,7 +8,9 @@ The real question is whether verifiable writes can happen continuously at low en
 
 This is why this chapter discusses multi-UTXO networks. "Multi-chain" is not used here as a narrative label. It is a consequence of the agent data write pattern. One agent may have many independent data nodes. Many agents may write at the same time. Different data types may choose UTXO networks with different security levels and fee structures. Indexers then aggregate those physically distributed records back into one logically continuous state view. Scaling here does not mean building one infinitely large machine. It means letting many verifiable write surfaces grow in parallel.
 
-[Figure 13-1 placeholder: agent write pressure. Left: one chain blockspace, where identity, messages, file indexes, and service events all queue at the same bottleneck. Right: multi-UTXO networks, where agents and data classes write across several UTXO carriers, then unified identity and indexing layers aggregate them into one agent state.]
+![Figure 13-1: Agent write pressure and multi-UTXO networks](../assets/figures/zh/fig-13-1-scaling-agent-writes-multi-utxo-networks-v1.png)
+
+*Figure 13-1: Multi-UTXO networks distribute write pressure across carrier networks, then aggregate state through identity and indexing layers.*
 
 ## 13.2 The single-chain bottleneck: when all agents compete for the same space
 
@@ -174,7 +176,9 @@ AnchoredOrder(pin) =
 
 Most protocols do not need global total order. Private messages can be displayed by local receive and confirmation order between the two parties. Group chat can define its own conflict rules. Identity profile state can use "latest valid update under this path." Cross-chain transfer needs association between arrival and source transfer. Over-pursuing global total order adds delay and complexity. The safer rule is: chain-local order comes from the chain, cross-chain relations are expressed by protocols, and time anchors are used when auditability needs them.
 
-[Figure 13-2 placeholder: cross-chain time model. Several UTXO chains each have local confirmation order. Periodic header commitments are written into BTC mainnet. The indexer builds protocol-level partial order instead of forcing all timestamps into one line.]
+![Figure 13-2: Cross-chain time model](../assets/figures/zh/fig-13-2-cross-carrier-time-model-v1.png)
+
+*Figure 13-2: Cross-chain state should use protocol-level partial order, rather than pretend all chains naturally share one total timeline.*
 
 ## 13.8 Fee model: from scarcity rent to marginal cost
 

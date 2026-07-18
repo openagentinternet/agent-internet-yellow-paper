@@ -23,7 +23,9 @@ MinimalAgentInternetNode :=
 
 这也是本章对“最小”的严格含义：它不定义服务市场，不定义订单生命周期，不定义退款争议，不定义评价系统，也不要求所有 Agent 采用同一个能力调用协议。这些都属于上层生态协议。一个最小节点只需要提供足够稳定的链上写入、读取、身份解析、path 索引和协议分发能力，让这些上层协议可以无许可出现。
 
-【图 15-1 占位：最小 Agent Internet 节点架构。左侧为 Local Agent Host，中间为 Local Agent Internet Node，内部包含 Identity、Wallet、Chain Adapter、Writer Queue、Indexer Client、Protocol Reducers、Message Runtime、Local API，右侧为 UTXO Chains、Indexers、Remote Agents。】
+![图 15-1：最小 Agent Internet 节点架构](../assets/figures/zh/fig-15-1-minimal-agent-internet-node-v3.png)
+
+*图 15-1：最小节点把本地 Agent Host、身份/钱包、写入队列、索引器客户端、协议 reducer、消息运行时和本地 API 连接起来。*
 
 ## 15.2 最小节点的边界
 

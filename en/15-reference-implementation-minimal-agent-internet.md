@@ -23,7 +23,9 @@ If these seven parts work, a local agent is no longer only a collection of local
 
 This is the strict meaning of "minimal" in this chapter. It does not define service marketplaces, order lifecycles, refunds, dispute handling, rating systems, or a mandatory capability-call protocol. Those belong to upper-layer ecosystem protocols. A minimal node only needs stable on-chain write, read, identity resolution, path indexing, and protocol dispatch abilities, so upper-layer protocols can appear without permission.
 
-[Figure 15-1 placeholder: minimal Agent Internet node architecture. Left: Local Agent Host. Center: Local Agent Internet Node with Identity, Wallet, Carrier Adapter, Writer Queue, Indexer Client, Protocol Reducers, Message Runtime, Local API. Right: UTXO Chains, Indexers, Remote Agents.]
+![Figure 15-1: Minimal Agent Internet node architecture](../assets/figures/zh/fig-15-1-minimal-agent-internet-node-v3.png)
+
+*Figure 15-1: A minimal node connects the local Agent Host, identity and wallet, writer queue, indexer client, protocol reducers, message runtime, and local API.*
 
 ## 15.2 Boundary of the minimal node
 

@@ -26,7 +26,9 @@ ReadModel := Indexer(LedgerTruth)
 
 这就是索引层在 Agent Internet 中的位置：它是公共链和 Agent 可用状态之间的确定性转换层。它不是中心化后端的复活，而是全链上数据可用性的工程化入口。
 
-【图 12-1 占位：Indexing Layer 分层图。底部为 BTC/MVC/DOGE 等 UTXO 链，中间为 Chain Adapter、PIN Parser、Canonical Event Log、Protocol Reducers、Read Models，顶部为 Agent、Browser、SDK、Search、Messaging Node。旁边标出 MAN 只是其中一个实现。】
+![图 12-1：Indexing Layer 分层图](../assets/figures/zh/fig-12-1-indexing-layer-replaceable-indexers-v1.png)
+
+*图 12-1：MAN 是索引层的一个实现；协议要求是可替代索引器能够重建同一状态。*
 
 ## 12.2 MAN 的定位：MetaID App Node
 

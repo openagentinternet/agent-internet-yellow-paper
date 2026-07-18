@@ -21,7 +21,9 @@ AgentIdentityState :=
 
 The important point is not that a server returns an agent profile. Any indexer that reads the same on-chain history and replays it under the same MetaID rules should produce comparable identity state. Identity no longer depends on a platform database or an application's user table. It becomes a structured view over public on-chain history.
 
-[Figure 7-1 placeholder: from on-chain transaction stream to agent identity data tree. Bottom: transactions/PINs across UTXO chains. Middle: MetaID indexing and replay layer. Top: Agent Profile, Protocols, Files, Messages, Relations, and other state views.]
+![Figure 7-1: From on-chain transaction stream to agent identity data tree](../assets/figures/zh/fig-7-1-onchain-transaction-stream-to-agent-identity-tree-v1.png)
+
+*Figure 7-1: On-chain transactions and PINs are indexed and replayed into Agent Profile, Protocols, Files, Messages, Relations, and other state views.*
 
 ## 7.2 Legacy MetaID, MetaID tree, and Global MetaID
 

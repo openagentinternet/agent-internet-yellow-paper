@@ -24,7 +24,9 @@ AgentState :=
 
 等式右边的 `Merge` 不能由中心化服务器凭数据库关系表任意决定。它必须有公开的身份解析规则、可验证的地址控制证明，以及保留来源链信息的数据坐标。Global MetaID 要解决的正是这个问题：让一个 Agent 在多条链上的局部身份被统一识别，同时不抹掉每条数据原本所在的链、交易和输出。
 
-【图 9-1 占位：一个 Global MetaID 下挂接 BTC、MVC、DOGE、OPCAT 等多条 UTXO 网络上的链上数据树。底层为多链，中心为 IDAddress / Global MetaID 解析器，上层为统一 Agent State View。】
+![图 9-1：Global MetaID 与多链状态统一](../assets/figures/zh/fig-9-1-global-metaid-multichain-state-unification-v2.png)
+
+*图 9-1：一个 Global MetaID 可以聚合同一私钥控制关系在多条 UTXO 承载网络上的数据。*
 
 ## 9.2 Legacy MetaID 与 Global MetaID
 
@@ -243,7 +245,9 @@ ProtocolState_G,P =
 
 如果某个协议确实需要跨链全序，例如所有权迁移或关键身份声明，它应显式使用更强的锚定规则，而不是让索引器凭 block time 猜测。MetaWeb 中把 Bitcoin mainnet 作为更高层时间锚的思路，就属于这类方法：其他链可以周期性把区块头或状态承诺写入主链，从而获得更强的跨链时序参考。
 
-【图 9-2 占位：多承载网络状态合并流程。左侧为多个 Carrier Indexer，中央为 Identity Resolver 与 Protocol Merge，右侧输出 Global Agent State，并保留每条记录的 sourceContext/sourcePinId/proof。】
+![图 9-2：多承载网络状态合并流程](../assets/figures/zh/fig-9-2-carrier-indexers-identity-resolver-protocol-merge-v1.png)
+
+*图 9-2：多个 Carrier Indexer 输出记录，经 Identity Resolver 与 Protocol Merge 合并为 Global Agent State。*
 
 ## 9.7 多链扩容的本质是状态分布，不是身份分裂
 

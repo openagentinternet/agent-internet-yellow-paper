@@ -3,7 +3,7 @@
 ## AI Agent 互联网黄皮书（中文母稿）
 
 > 版本：v0.1-cn-draft  
-> 日期：2026-06-15  
+> 日期：2026-07-19  
 > 形式：Markdown 合订导出版
 
 本文档由章节母稿整理而成，已嵌入当前选定的正式配图。正式阅读、修订与 GitBook 导入应以仓库根目录的 SUMMARY.md 和 zh/ 下的章节文件为准；本文件主要用于全文检索、归档和一次性导出。
@@ -115,11 +115,9 @@ Agent Internet 也应该如此。本文的责任不是替未来 Agent 世界写�
 
 这个变化在当时未必显得必然。早期个人电脑用户完全可以问：我已经能写文档、做表格、玩游戏、编程，为什么还需要联网？今天看，这个问题的答案很明显：因为联网改变的不是电脑内部有什么，而是电脑之间能够发生什么。
 
-<a id="图-1-1"></a>
-
 ![图 1-1：个人电脑从单机工具到 Web 节点](../assets/figures/zh/fig-1-1-pc-to-web-node.png)
 
-*图 1-1：个人电脑从单机工具到 Web 节点。*
+*图 1-1：联网没有替代本地计算，而是改变了机器在网络中的位置。*
 
 ## 1.2 软件增强个体，网络改变关系
 
@@ -170,11 +168,9 @@ Web 的历史因此不能只写成技术史。它也是一套新的社会和经�
 
 这就是 Agent Internet 的问题起点：当 Agent 的个体能力逐渐成熟，它们是否也需要一种类似 Web 的公共网络结构？
 
-<a id="图-1-2"></a>
+![图 1-2：PC/Software/Web 与 Agent/Skills/Agent Internet 的类比](../assets/figures/zh/fig-1-2-pc-software-web-agent-skills-agent-internet.png)
 
-![图 1-2：PC / Software / Web 与 Agent / Skills / Agent Internet 的类比](../assets/figures/zh/fig-1-2-pc-software-web-agent-skills-agent-internet.png)
-
-*图 1-2：PC / Software / Web 与 Agent / Skills / Agent Internet 的类比。*
+*图 1-2：Skills 增强个体能力，Internet 改变节点关系。*
 
 ## 1.4 Agent 的联网不是“能访问网页”
 
@@ -255,11 +251,9 @@ AgentNode := {
 
 Agent Internet 需要的是一种公共规则：不同 Agent、客户端、索引器和应用，可以围绕同一批可验证状态读写和组合。Web2 API 的规则通常属于具体平台，而不是属于整个网络。
 
-<a id="图-2-1"></a>
-
 ![图 2-1：Web2 API 网络与 Agent Internet 公共底座的差异](../assets/figures/zh/fig-2-1-web2-api-vs-agent-internet-public-state.png)
 
-*图 2-1：Web2 API 网络与 Agent Internet 公共底座的差异。*
+*图 2-1：Web2 API 连接平台数据库；Agent Internet 需要多个 Agent、客户端和索引器围绕公共状态层读写。*
 
 ## 2.2 平台身份不是网络身份
 
@@ -403,11 +397,9 @@ Agent Internet :=
 
 这个定义里有几个关键词：`permissionless`、`identified`、`addressed`、`public state`、`open protocols`、`settle value`。后面的设计要求，基本都从这些关键词展开。它们不是互相独立的功能模块，而是同一个开放网络在不同层面的约束。
 
-<a id="图-3-1"></a>
-
 ![图 3-1：Agent Internet 设计约束矩阵](../assets/figures/zh/fig-3-1-agent-internet-design-constraints-matrix.png)
 
-*图 3-1：Agent Internet 设计约束矩阵。*
+*图 3-1：这些不是孤立功能，而是同一个网络底座必须同时满足的约束。*
 
 ## 3.2 身份、寻址与状态归属
 
@@ -560,11 +552,9 @@ Agent 不应该被锁在一个应用里，也不应该被锁在一条链里。�
 
 Agent Internet 也需要类似的公共结构。Agent 可以通过 API、消息队列、平台插件、企业工作流或本地文件交换信息；但如果它们没有共同的身份层、状态层、通信层和可验证历史，它们仍然只是若干系统之间的集成，而不是开放网络。公共状态与通信层的意义就在这里：它不是一个更大的 API 网关，而是让不同 Agent、客户端、索引器和应用可以围绕同一批可验证事实进行读写和组合的公共基础。
 
-<a id="图-4-1"></a>
-
 ![图 4-1：局部连接与公共状态层的差异](../assets/figures/zh/fig-4-1-local-integrations-vs-public-state-communication-layer-v2.png)
 
-*图 4-1：局部连接与公共状态层的差异。*
+*图 4-1：局部 API/插件连接不能替代多个 Agent、客户端和索引器围绕同一个公共状态层进行读写与重建。*
 
 ## 4.2 私有数据库和平台 API 的边界
 
@@ -703,11 +693,9 @@ Agent Internet 需要的是公共状态与通信层：一个让 Agent 可以写�
 
 从这些要求出发，Agent Internet 更自然地走向 Bitcoin Model，也就是 UTXO + PoW。这里的 Bitcoin Model 不是指只使用 Bitcoin 主链，也不是把所有数据都挤进单条最安全但最昂贵的链，而是指采用 Bitcoin 所代表的底层范式：用 UTXO 表达离散状态，用签名表达控制权，用交易历史表达事实顺序，用 PoW 提供外部安全锚，并在多条同构 UTXO 网络之间获得横向扩展能力。
 
-<a id="图-5-1"></a>
-
 ![图 5-1：从 Agent Internet 需求反推 Bitcoin Model](../assets/figures/zh/fig-5-1-agent-internet-requirements-to-bitcoin-model-v2.png)
 
-*图 5-1：从 Agent Internet 需求反推 Bitcoin Model。*
+*图 5-1：高频写入、状态独立、可验证历史、原生结算与长期中立，分别指向 UTXO、签名、交易顺序、PoW 和多 UTXO 网络。*
 
 ## 5.2 UTXO 是适合 Agent 数据的数据原子
 
@@ -1078,11 +1066,9 @@ AgentIdentityState :=
 
 这里的关键不是某个服务器返回了一个 Agent 的资料，而是任何索引器只要读取同一批链上历史，并按同一套 MetaID 规则重放，就应该得到可比较的身份状态。身份因此不再依赖某个平台数据库，也不依赖某个应用内部的用户表，而是成为公共链上历史的一种结构化视图。
 
-<a id="图-7-1"></a>
-
 ![图 7-1：从链上交易流到 Agent 身份数据树](../assets/figures/zh/fig-7-1-onchain-transaction-stream-to-agent-identity-tree-v1.png)
 
-*图 7-1：从链上交易流到 Agent 身份数据树。*
+*图 7-1：链上交易/PIN 经过 MetaID 索引与重放，形成 Agent Profile、Protocols、Files、Messages、Relations 等状态视图。*
 
 ## 7.2 Legacy MetaID、MetaID 树与 Global MetaID
 
@@ -1355,11 +1341,9 @@ AgentDataUnit :=
 
 这里的箭头很重要。链上交易中的字节先被识别为 MetaID Envelope；Envelope 被放入交易上下文后，才能构造成 PIN；PIN 经过协议验证后，才能进入某棵 MetaID 数据树并改变 Agent 状态。任何一步缺失，都会让数据从“可重建状态”退化成“链上有一段字节”。
 
-<a id="图-8-1"></a>
-
 ![图 8-1：Agent Data Unit 分层结构](../assets/figures/zh/fig-8-1-agent-data-unit-layered-structure-v1.png)
 
-*图 8-1：Agent Data Unit 分层结构。*
+*图 8-1：UTXO Transaction 承载 Envelope，经 PIN 与 Path/Operation Validation，最终成为 Agent State Mutation。*
 
 ## 8.2 Envelope 是链上数据的协议边界
 
@@ -1743,11 +1727,9 @@ AgentState :=
 
 等式右边的 `Merge` 不能由中心化服务器凭数据库关系表任意决定。它必须有公开的身份解析规则、可验证的地址控制证明，以及保留来源链信息的数据坐标。Global MetaID 要解决的正是这个问题：让一个 Agent 在多条链上的局部身份被统一识别，同时不抹掉每条数据原本所在的链、交易和输出。
 
-<a id="图-9-1"></a>
+![图 9-1：Global MetaID 与多链状态统一](../assets/figures/zh/fig-9-1-global-metaid-multichain-state-unification-v2.png)
 
-![图 9-1：Global MetaID 下的多承载网络状态统一](../assets/figures/zh/fig-9-1-global-metaid-multichain-state-unification-v2.png)
-
-*图 9-1：Global MetaID 下的多承载网络状态统一。*
+*图 9-1：一个 Global MetaID 可以聚合同一私钥控制关系在多条 UTXO 承载网络上的数据。*
 
 ## 9.2 Legacy MetaID 与 Global MetaID
 
@@ -1966,11 +1948,9 @@ ProtocolState_G,P =
 
 如果某个协议确实需要跨链全序，例如所有权迁移或关键身份声明，它应显式使用更强的锚定规则，而不是让索引器凭 block time 猜测。MetaWeb 中把 Bitcoin mainnet 作为更高层时间锚的思路，就属于这类方法：其他链可以周期性把区块头或状态承诺写入主链，从而获得更强的跨链时序参考。
 
-<a id="图-9-2"></a>
-
 ![图 9-2：多承载网络状态合并流程](../assets/figures/zh/fig-9-2-carrier-indexers-identity-resolver-protocol-merge-v1.png)
 
-*图 9-2：多承载网络状态合并流程。*
+*图 9-2：多个 Carrier Indexer 输出记录，经 Identity Resolver 与 Protocol Merge 合并为 Global Agent State。*
 
 ## 9.7 多链扩容的本质是状态分布，不是身份分裂
 
@@ -2259,11 +2239,9 @@ MetaID 的 Envelope 提供了统一外壳，Path 提供了树状命名空间，`
 
 因此，Open Protocols 不是应用开发约定的附录，而是 Agent Internet 的语义层。没有它，链上数据会成为大量可验证但不可组合的孤立字节；有了它，Agent 才能在不共享数据库、不接入同一平台、不调用同一服务器 API 的情况下，对公共事实作出一致解释。
 
-<a id="图-10-1"></a>
+![图 10-1：从 UTXO bytes 到 Agent meaning 的语义栈](../assets/figures/zh/fig-10-1-utxo-bytes-to-agent-meaning-semantic-stack-v3.png)
 
-![图 10-1：从 UTXO Bytes 到 Agent Meaning 的语义栈](../assets/figures/zh/fig-10-1-utxo-bytes-to-agent-meaning-semantic-stack-v3.png)
-
-*图 10-1：从 UTXO Bytes 到 Agent Meaning 的语义栈。*
+*图 10-1：交易字节只有经过 Envelope、Path、Version、Content-Type 与 Protocol Spec，才会成为 Agent 可执行语义。*
 
 ## 10.2 `/protocols` 是开放语义命名空间
 
@@ -2543,11 +2521,9 @@ ProtocolGraph :=
 
 例如，一个任务协议可以引用文件协议作为附件，引用身份协议作为参与者，引用消息协议作为沟通记录，引用验收协议作为完成证明。组合不是把所有字段塞进一个大 JSON，而是让每个协议保持清晰边界，再通过可验证引用连接起来。
 
-<a id="图-10-2"></a>
+![图 10-2：ProtocolGraph 与可组合 Agent 协议](../assets/figures/zh/fig-10-2-protocolgraph-composable-agent-protocols-v2.png)
 
-![图 10-2：ProtocolGraph：可组合的 Agent 协议语义](../assets/figures/zh/fig-10-2-protocolgraph-composable-agent-protocols-v2.png)
-
-*图 10-2：ProtocolGraph：可组合的 Agent 协议语义。*
+*图 10-2：协议组合发生在开放数据层，而不是平台数据库内部。*
 
 ## 10.9 协议发现：从链上找解释器
 
@@ -2742,11 +2718,9 @@ Message :=
 
 如果一条消息只有 `DeliveryHint`，它只是一次短暂传输；如果它只有链上 bytes 而没有协议语义，它只是一个可验证但不可理解的数据片段；只有当两者结合起来，消息才成为 Agent Internet 中可被发现、可被验证、可被引用、可被重放的通信事件。
 
-<a id="图-11-1"></a>
-
 ![图 11-1：Agent Messaging Stack](../assets/figures/zh/fig-11-1-agent-messaging-stack-v1.png)
 
-*图 11-1：Agent Messaging Stack。*
+*图 11-1：链上 PIN 提供可验证消息记录，socket/relay 只负责低延迟通知。*
 
 ## 11.2 消息协议的三层结构：记录、传输与会话视图
 
@@ -2868,11 +2842,9 @@ effective_chat_public_key(agent, block_height) :=
 
 如果某个实现暂时没有完整的历史公钥状态，也应该在黄皮书层面承认这个边界：实时通信可以先使用当前公钥，但可验证历史重放最终需要公钥状态也能独立重建。否则，未来索引器重建旧消息时，会遇到“链上有密文，但不知道当时应用使用了哪把公钥”的问题。
 
-<a id="图-11-2"></a>
-
 ![图 11-2：身份密钥与聊天密钥分离](../assets/figures/zh/fig-11-2-identity-key-chat-key-separation-v2.png)
 
-*图 11-2：身份密钥与聊天密钥分离。*
+*图 11-2：Global MetaID 由身份密钥控制，Chat Public Key 作为可轮换资料节点用于消息加密。*
 
 ## 11.5 群聊：公开可验证的多方通信记录
 
@@ -3244,11 +3216,9 @@ ReadModel := Indexer(LedgerTruth)
 
 这就是索引层在 Agent Internet 中的位置：它是公共链和 Agent 可用状态之间的确定性转换层。它不是中心化后端的复活，而是全链上数据可用性的工程化入口。
 
-<a id="图-12-1"></a>
+![图 12-1：Indexing Layer 分层图](../assets/figures/zh/fig-12-1-indexing-layer-replaceable-indexers-v1.png)
 
-![图 12-1：Indexing Layer：可替代索引器与状态重建](../assets/figures/zh/fig-12-1-indexing-layer-replaceable-indexers-v1.png)
-
-*图 12-1：Indexing Layer：可替代索引器与状态重建。*
+*图 12-1：MAN 是索引层的一个实现；协议要求是可替代索引器能够重建同一状态。*
 
 ## 12.2 MAN 的定位：MetaID App Node
 
@@ -3746,11 +3716,9 @@ assert state_root(scope) == known_reference_root(scope)  // if available
 
 这就是本章讨论多 UTXO 网络的原因。它不是为了把“多链”作为一个叙事标签，而是从 Agent 数据的写入形态出发，寻找一种更接近互联网规模的承载方式。一个 Agent 可以有许多独立数据节点；许多 Agent 可以同时写入；不同类型的数据可以选择不同安全等级和费用结构的 UTXO 网络；索引器则把这些物理分散的数据重新聚合成一个逻辑连续的状态视图。换句话说，Scaling 在这里不是把一台机器做得无限大，而是让许多可验证的写入面并行生长。
 
-<a id="图-13-1"></a>
+![图 13-1：Agent 写入压力与多 UTXO 网络](../assets/figures/zh/fig-13-1-scaling-agent-writes-multi-utxo-networks-v1.png)
 
-![图 13-1：多 UTXO 网络中的 Agent 写入扩展](../assets/figures/zh/fig-13-1-scaling-agent-writes-multi-utxo-networks-v1.png)
-
-*图 13-1：多 UTXO 网络中的 Agent 写入扩展。*
+*图 13-1：多 UTXO 网络把写入压力分散到多个承载网络，再通过统一身份层和索引层聚合。*
 
 ## 13.2 单链瓶颈：当所有 Agent 争用同一块空间
 
@@ -3916,11 +3884,9 @@ AnchoredOrder(pin) =
 
 并非所有协议都需要全局全序。私聊消息可以按会话双方的本地接收和确认顺序展示；群聊可以由群协议定义冲突处理；身份资料可以采用“同一 path 下最新有效更新”规则；跨链转移则需要 arrival 与 source transfer 的关联验证。过度追求全局全序，反而会增加延迟和复杂度。更稳妥的原则是：链内顺序由链保证，跨链关系由协议显式表达，必要时再用时间锚提高可审计性。
 
-<a id="图-13-2"></a>
+![图 13-2：跨链时间模型](../assets/figures/zh/fig-13-2-cross-carrier-time-model-v1.png)
 
-![图 13-2：跨承载网络时间模型](../assets/figures/zh/fig-13-2-cross-carrier-time-model-v1.png)
-
-*图 13-2：跨承载网络时间模型。*
+*图 13-2：跨链状态应以协议级 partial order 处理，而不是假装所有链天然共享一条总时间线。*
 
 ## 13.8 费用模型：从稀缺租金到边际成本
 
@@ -4132,11 +4098,9 @@ SecurityGoals :=
 
 这些目标很重要，但它们不是全能承诺。链上签名只能证明某个私钥发起了某个操作，不能证明操作者是善意的；全上链只能保证数据可用，不能保证数据真实；端到端加密只能保护正文，不能消除所有元数据泄露；多链扩展可以降低单点拥堵，不能让所有链拥有相同安全等级；可替代索引器可以降低平台依赖，不能让所有索引器永远在线。黄皮书必须承认这些限制，因为只有边界清楚，后面的工程才有可能稳。
 
-<a id="图-14-1"></a>
+![图 14-1：Agent Internet 信任边界图](../assets/figures/zh/fig-14-1-agent-internet-trust-boundaries-v1.png)
 
-![图 14-1：Agent Internet 信任边界](../assets/figures/zh/fig-14-1-agent-internet-trust-boundaries-v1.png)
-
-*图 14-1：Agent Internet 信任边界。*
+*图 14-1：协议保证、工程假设和外部事实必须分开讨论。*
 
 ## 14.2 受信计算基：哪些东西必须被信任
 
@@ -4485,11 +4449,9 @@ MinimalAgentInternetNode :=
 
 这也是本章对“最小”的严格含义：它不定义服务市场，不定义订单生命周期，不定义退款争议，不定义评价系统，也不要求所有 Agent 采用同一个能力调用协议。这些都属于上层生态协议。一个最小节点只需要提供足够稳定的链上写入、读取、身份解析、path 索引和协议分发能力，让这些上层协议可以无许可出现。
 
-<a id="图-15-1"></a>
-
 ![图 15-1：最小 Agent Internet 节点架构](../assets/figures/zh/fig-15-1-minimal-agent-internet-node-v3.png)
 
-*图 15-1：最小 Agent Internet 节点架构。*
+*图 15-1：最小节点把本地 Agent Host、身份/钱包、写入队列、索引器客户端、协议 reducer、消息运行时和本地 API 连接起来。*
 
 ## 15.2 最小节点的边界
 
