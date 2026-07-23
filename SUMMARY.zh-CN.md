@@ -1,6 +1,6 @@
 # Summary
 
-## 中文母稿
+## 中文版
 
 - [摘要](zh/00-abstract.md)
 - [前言：最小核心与生态边界](zh/00-preface-minimal-core-and-ecosystem-boundary.md)
@@ -31,3 +31,8 @@
 - [附录 G：参考文献与资料来源](zh/appendix-g-references.md)
 - [附录 H：Global MetaID / IDAddress 生成与解析规范](zh/appendix-h-global-metaid-idaddress-specification.md)
 - [附录 I：Permissionless Chain Onboarding：像 ISP 一样接入 Agent Internet](zh/appendix-i-permissionless-chain-onboarding-isp-model.md)
+
+## English Edition
+
+- [English table of contents](SUMMARY.md)
+- [English introduction](README.md)

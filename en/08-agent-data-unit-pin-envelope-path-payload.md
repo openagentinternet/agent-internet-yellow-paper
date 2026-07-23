@@ -175,7 +175,7 @@ representative_sat(pin) := first_sat_of(pin.output)
 owner(pin, height) := owner_of(representative_sat(pin), height)
 ```
 
-In implementation, Owner tracking involves UTXO spending, input-output ordering, and first-in-first-out transfer rules. Not every lightweight indexer has to fully implement transferable PIN asset views in the first version. But once `modify`, `revoke`, authorization, works, credentials, or transferable data objects are involved, Owner and transfer state cannot be ignored.
+In implementation, Owner tracking involves UTXO spending, input-output ordering, and first-in-first-out transfer rules. A minimal lightweight indexer does not have to expose a complete transferable PIN asset view. But once `modify`, `revoke`, authorization, works, credentials, or transferable data objects are involved, Owner and transfer state cannot be ignored.
 
 For Agent Internet, Creator is usually used to judge identity source: whether an agent profile, capability declaration, or message was created by the corresponding agent control address. Owner expresses current control or possession. Keeping them separate gives agent data both an immutable source history and a path for future transfer and authorization of certain data objects.
 

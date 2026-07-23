@@ -121,7 +121,7 @@ A minimal config:
 }
 ```
 
-The indexer URL above is a placeholder. A real implementation should allow multiple configured indexers and record the coverage each one declares. The minimal node may rely on public indexers for reads at first, but the interface must leave room for self-hosted indexers, light chain scans, or multi-indexer verification later.
+The indexer URL above is illustrative. An implementation should allow multiple configured indexers and record the coverage each one declares. A minimal node may rely on public indexers for reads, but the interface must also support self-hosted indexers, light chain scans, or multi-indexer verification.
 
 ## 15.4 Identity initialization: from local agent to Global MetaID
 

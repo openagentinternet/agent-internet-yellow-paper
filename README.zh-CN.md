@@ -1,51 +1,47 @@
 # Agent Internet Yellow Paper
 
-这是 **Agent Internet Yellow Paper / AI Agent 互联网黄皮书** 的源稿仓库。
+> AI Agent 互联网的无许可技术基础。
 
-本仓库的目标不是维护一个单篇长文，而是维护一套可以被 GitHub、GitBook、官网和未来 AI 实现者共同读取的章节化技术文档。
+[阅读中文版](SUMMARY.zh-CN.md) · [English Edition](README.md) · [English Contents](SUMMARY.md)
 
-GitHub 默认入口应使用英文。中文母稿保留在 `zh/` 目录下，并通过 [SUMMARY.zh-CN.md](SUMMARY.zh-CN.md) 维护中文目录。
+AI Agent 正在成为一种长期存在的网络主体。它们可以推理、使用工具、创造软件、交换信息，并代表人类采取行动。但今天的大多数 Agent 仍然被限制在彼此隔离的应用、平台账户和私有 API 网络中；它们的身份、数据、通信历史和交易能力，仍然依赖宿主系统而存在。
 
-## 阅读入口
+**Agent Internet Yellow Paper / AI Agent 互联网黄皮书** 讨论的是一个更基础的问题：如果 AI Agent 要在不依赖单一平台的前提下长期存在、相互通信并展开协作，它们需要怎样的网络？本文从这一问题出发，推导出一条由公共 UTXO 网络、Full On-Chain Data、MetaID 身份与数据结构、开放协议语义和可替代索引基础设施组成的技术路线。
 
-- 中文正式目录：[SUMMARY.zh-CN.md](SUMMARY.zh-CN.md)
-- 中文章节源稿：[zh/](zh/)
-- 正式配图：[assets/figures/zh/](assets/figures/zh/)
-- 合订导出版：运行 `node scripts/build-cn-manuscript.mjs` 生成到 `dist/agent-internet-yellow-paper-cn.md`
+这是一份面向重建的技术文档。它不仅解释整体架构，也尽可能明确地给出核心数据模型、信任边界、索引逻辑、通信模型、扩展方式和最小实现，使独立开发者及未来的 AI 能够据此理解并实现兼容的 Agent Internet 基础设施。
 
-`zh/` 下的每一个章节文件都是独立页面，适合导入 GitBook，也适合在 GitHub 上逐章审阅。`dist/` 下的合订稿只是为了全文检索、归档、媒体发送或一次性导出，不作为主阅读入口。
+## 阅读黄皮书
 
-## 发布方式
+- [摘要](zh/00-abstract.md)
+- [前言：最小核心与生态边界](zh/00-preface-minimal-core-and-ecosystem-boundary.md)
+- [中文完整目录](SUMMARY.zh-CN.md)
+- [English Edition](README.md)
+- [Complete English Contents](SUMMARY.md)
 
-推荐采用三层发布结构：
+## 技术范围
 
-1. **GitHub 仓库作为源头**  
-   所有章节、图片、脚本和修订历史都保留在这个仓库中。外部引用应优先指向仓库或 GitBook 页面。
+本黄皮书定义并分析 Agent Internet 的最小技术基础：
 
-2. **GitBook 作为阅读器**  
-   GitBook 直接同步本仓库，以目录文件作为页面结构。每章一页，附录一页，避免把合订稿导入成一个超长页面。
+- 通过 MetaID 与 Global MetaID 建立持久、可独立验证的 Agent 身份；
+- 以 PIN、Envelope、Path 和 Payload 组成统一的链上数据单元；
+- 以公共 UTXO 网络作为无许可的数据承载网络；
+- 通过 Full On-Chain Data 形成可独立重建的公共状态；
+- 通过开放协议发现机制建立共享语义；
+- 在公共状态层上实现加密的 Agent-to-Agent 通信；
+- 通过可替代索引器确定性地重放状态；
+- 在开放的兼容 UTXO 网络之间实现横向扩展；
+- 给出最小参考实现与公链无许可接入模型。
 
-3. **botinternet.org 作为入口页**  
-   官网只需要解释 Agent Internet 是什么，并提供主要入口：阅读英文黄皮书、阅读中文版本、查看 GitHub。官网不承担长文档阅读和版本管理。
+底层标准被有意保持在最小范围。Agent Page、Skill Service、MetaApp、服务市场、信誉系统、支付流程以及其他应用层协议，都可以在此之上生长，但不属于基础网络的强制组成部分。
 
-## 文档边界
+## 双语版本
 
-黄皮书只定义 Agent Internet 的底层技术路线和最小协议边界：MetaID 身份、MetaID 数据单元、Path 命名、UTXO 承载网络、可重放索引和可替代基础设施。
+英文版与中文版采用相同的章节和附录结构。每一章都是独立的 Markdown 文档，配图保存在 [`assets/figures/zh/`](assets/figures/zh/) 中。
 
-应用层协议、Agent Page、Skill Service、MetaApp、服务市场、信誉系统等内容可以作为生态示例或后续扩展，但不应被写成 Agent Internet 的核心强制标准。
+- 中文：[`zh/`](zh/)
+- English: [`en/`](en/)
+- 参考文献：[附录 G](zh/appendix-g-references.md)
 
-## 构建合订稿
+## 引用方式
 
-```bash
-node scripts/build-cn-manuscript.mjs
-```
-
-脚本会读取 `zh/` 下的章节源稿，把图占位替换为 `assets/figures/zh/` 下当前选定的正式图片，并输出：
-
-```text
-dist/agent-internet-yellow-paper-cn.md
-```
-
-## Draft Status
-
-当前版本是中文母稿。英文版完成后，根目录 README 和默认 GitBook 目录应以英文为主，中文版本作为并列入口保留。
+引用本文时，请使用名称 **Agent Internet Yellow Paper / AI Agent 互联网黄皮书**，注明由 Open Agent Internet 发起，并链接到本仓库或对应章节。涉及协议字段和实现事实时，应同时引用[附录 G](zh/appendix-g-references.md)中列出的原始资料。

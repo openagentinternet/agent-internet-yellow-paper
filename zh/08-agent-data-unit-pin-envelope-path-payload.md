@@ -175,7 +175,7 @@ representative_sat(pin) := first_sat_of(pin.output)
 owner(pin, height) := owner_of(representative_sat(pin), height)
 ```
 
-在实现中，Owner 跟踪会涉及 UTXO 花费、输入输出顺序和先进先出转移规则。并非所有轻量级索引器都需要在第一版中完整实现可转移 PIN 资产视图，但只要涉及 `modify`、`revoke`、授权、作品、凭证或可转移数据对象，就不能忽略 Owner 和 transfer 状态。
+在实现中，Owner 跟踪会涉及 UTXO 花费、输入输出顺序和先进先出转移规则。最小轻量索引器不必提供完整的可转移 PIN 资产视图，但只要涉及 `modify`、`revoke`、授权、作品、凭证或可转移数据对象，就不能忽略 Owner 和 transfer 状态。
 
 对于 Agent Internet，Creator 通常用于判断身份来源：某条 Agent 资料、能力声明或消息是否由对应 Agent 控制地址创建。Owner 则用于表达当前控制或持有关系。两者的分离，使 Agent 数据既可以具备不可篡改的来源历史，也可以支持某些数据对象在未来发生转移和授权。
 

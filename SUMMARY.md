@@ -32,11 +32,7 @@
 - [Appendix H: Global MetaID / IDAddress generation and parsing specification](en/appendix-h-global-metaid-idaddress-specification.md)
 - [Appendix I: Permissionless Chain Onboarding, joining Agent Internet like an ISP](en/appendix-i-permissionless-chain-onboarding-isp-model.md)
 
-## Chinese Edition
+## Chinese Edition / 中文版
 
-- [Chinese master draft / 中文母稿](SUMMARY.zh-CN.md)
-
-## Repository
-
-- [README](README.md)
+- [中文目录](SUMMARY.zh-CN.md)
 - [中文说明](README.zh-CN.md)
